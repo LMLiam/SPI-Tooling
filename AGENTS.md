@@ -1,3 +1,7 @@
+## Pull requests
+
+Every PR into `main`, documentation included, must raise `baseVersion` in `gradle.properties` following SemVer: `verify-version.yml` fails otherwise, because each merge releases that version.
+
 ## graphify
 
 This project has a knowledge graph at graphify-out/ with god nodes, community structure, and cross-file relationships.
